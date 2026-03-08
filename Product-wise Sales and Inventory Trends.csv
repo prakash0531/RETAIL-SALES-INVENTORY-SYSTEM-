@@ -1,0 +1,911 @@
+"product_id","product_name","brand_name","total_quantity_sold","total_revenue","quantity_in_stock"
+7,"Trek Slash 8 27.5 - 2016","Trek","308","1231996.92",8
+7,"Trek Slash 8 27.5 - 2016","Trek","154","615998.46",12
+9,"Trek Conduit+ - 2016","Trek","145","434998.55",11
+9,"Trek Conduit+ - 2016","Trek","145","434998.55",17
+9,"Trek Conduit+ - 2016","Trek","145","434998.55",23
+4,"Trek Fuel EX 8 29 - 2016","Trek","143","414698.57",11
+4,"Trek Fuel EX 8 29 - 2016","Trek","143","414698.57",23
+4,"Trek Fuel EX 8 29 - 2016","Trek","143","414698.57",2
+51,"Trek Silque SLR 8 Women's - 2017","Trek","58","376999.42",2
+43,"Trek Fuel EX 9.8 27.5 Plus - 2017","Trek","66","349799.34",2
+62,"Trek Boone 7 - 2017","Trek","84","293999.16",4
+49,"Trek Domane SL 6 - 2017","Trek","74","258999.26",4
+11,"Surly Straggler 650b - 2016","Surly","151","253829.49",8
+11,"Surly Straggler 650b - 2016","Surly","151","253829.49",30
+11,"Surly Straggler 650b - 2016","Surly","151","253829.49",21
+56,"Trek Domane SLR 6 Disc - 2017","Trek","43","236499.57",19
+56,"Trek Domane SLR 6 Disc - 2017","Trek","43","236499.57",15
+56,"Trek Domane SLR 6 Disc - 2017","Trek","43","236499.57",20
+10,"Surly Straggler - 2016","Surly","147","227703.00",15
+10,"Surly Straggler - 2016","Surly","147","227703.00",13
+10,"Surly Straggler - 2016","Surly","147","227703.00",21
+8,"Trek Remedy 29 Carbon Frameset - 2016","Trek","125","224998.75",1
+8,"Trek Remedy 29 Carbon Frameset - 2016","Trek","125","224998.75",0
+8,"Trek Remedy 29 Carbon Frameset - 2016","Trek","125","224998.75",12
+55,"Trek Domane S 6 - 2017","Trek","78","210599.22",5
+61,"Trek Powerfly 8 FS Plus - 2017","Trek","41","204999.59",20
+61,"Trek Powerfly 8 FS Plus - 2017","Trek","41","204999.59",28
+61,"Trek Powerfly 8 FS Plus - 2017","Trek","41","204999.59",30
+58,"Trek Madone 9.2 - 2017","Trek","39","194999.61",27
+58,"Trek Madone 9.2 - 2017","Trek","39","194999.61",1
+58,"Trek Madone 9.2 - 2017","Trek","39","194999.61",15
+28,"Surly Karate Monkey 27.5+ Frameset - 2017","Surly","78","194999.22",20
+51,"Trek Silque SLR 8 Women's - 2017","Trek","29","188499.71",8
+50,"Trek Silque SLR 7 Women's - 2017","Trek","30","179999.70",29
+50,"Trek Silque SLR 7 Women's - 2017","Trek","30","179999.70",7
+50,"Trek Silque SLR 7 Women's - 2017","Trek","30","179999.70",25
+43,"Trek Fuel EX 9.8 27.5 Plus - 2017","Trek","33","174899.67",26
+5,"Heller Shagamaw Frame - 2016","Heller","129","170407.71",3
+5,"Heller Shagamaw Frame - 2016","Heller","129","170407.71",1
+5,"Heller Shagamaw Frame - 2016","Heller","129","170407.71",22
+40,"Trek Fuel EX 9.8 29 - 2017","Trek","33","164999.67",2
+40,"Trek Fuel EX 9.8 29 - 2017","Trek","33","164999.67",15
+40,"Trek Fuel EX 9.8 29 - 2017","Trek","33","164999.67",24
+62,"Trek Boone 7 - 2017","Trek","42","146999.58",21
+49,"Trek Domane SL 6 - 2017","Trek","37","129499.63",8
+3,"Surly Wednesday Frameset - 2016","Surly","126","125998.74",6
+3,"Surly Wednesday Frameset - 2016","Surly","126","125998.74",28
+3,"Surly Wednesday Frameset - 2016","Surly","126","125998.74",0
+47,"Trek Remedy 9.8 - 2017","Trek","22","116599.78",0
+47,"Trek Remedy 9.8 - 2017","Trek","22","116599.78",21
+47,"Trek Remedy 9.8 - 2017","Trek","22","116599.78",14
+55,"Trek Domane S 6 - 2017","Trek","39","105299.61",11
+63,"Trek Boone Race Shop Limited - 2017","Trek","29","101499.71",8
+63,"Trek Boone Race Shop Limited - 2017","Trek","29","101499.71",4
+63,"Trek Boone Race Shop Limited - 2017","Trek","29","101499.71",5
+28,"Surly Karate Monkey 27.5+ Frameset - 2017","Surly","39","97499.61",25
+16,"Electra Townie Original 7D EQ - 2016","Electra","156","93598.44",19
+16,"Electra Townie Original 7D EQ - 2016","Electra","156","93598.44",20
+16,"Electra Townie Original 7D EQ - 2016","Electra","156","93598.44",4
+2,"Ritchey Timberwolf Frameset - 2016","Ritchey","118","88498.82",16
+2,"Ritchey Timberwolf Frameset - 2016","Ritchey","118","88498.82",24
+2,"Ritchey Timberwolf Frameset - 2016","Ritchey","118","88498.82",5
+12,"Electra Townie Original 21D - 2016","Electra","153","84148.47",30
+12,"Electra Townie Original 21D - 2016","Electra","153","84148.47",16
+12,"Electra Townie Original 21D - 2016","Electra","153","84148.47",2
+26,"Electra Townie Original 7D EQ - 2016","Electra","134","80398.66",27
+26,"Electra Townie Original 7D EQ - 2016","Electra","134","80398.66",2
+26,"Electra Townie Original 7D EQ - 2016","Electra","134","80398.66",16
+6,"Surly Ice Cream Truck Frameset - 2016","Surly","167","78488.33",11
+6,"Surly Ice Cream Truck Frameset - 2016","Surly","167","78488.33",0
+6,"Surly Ice Cream Truck Frameset - 2016","Surly","167","78488.33",27
+42,"Trek Fuel EX 5 27.5 Plus - 2017","Trek","34","78199.66",16
+42,"Trek Fuel EX 5 27.5 Plus - 2017","Trek","34","78199.66",0
+42,"Trek Fuel EX 5 27.5 Plus - 2017","Trek","34","78199.66",9
+54,"Trek Domane SL Disc Frameset - 2017","Trek","24","76799.76",13
+54,"Trek Domane SL Disc Frameset - 2017","Trek","24","76799.76",6
+54,"Trek Domane SL Disc Frameset - 2017","Trek","24","76799.76",11
+20,"Electra Townie Original 7D EQ - Women's - 2016","Electra","125","74998.75",19
+20,"Electra Townie Original 7D EQ - Women's - 2016","Electra","125","74998.75",26
+20,"Electra Townie Original 7D EQ - Women's - 2016","Electra","125","74998.75",20
+24,"Electra Townie Original 21D - 2016","Electra","136","74798.64",10
+24,"Electra Townie Original 21D - 2016","Electra","136","74798.64",16
+24,"Electra Townie Original 21D - 2016","Electra","136","74798.64",18
+25,"Electra Townie Original 7D - 2015/2016","Electra","148","73998.52",15
+25,"Electra Townie Original 7D - 2015/2016","Electra","148","73998.52",18
+25,"Electra Townie Original 7D - 2015/2016","Electra","148","73998.52",10
+15,"Electra Moto 1 - 2016","Electra","137","72608.63",3
+15,"Electra Moto 1 - 2016","Electra","137","72608.63",22
+15,"Electra Moto 1 - 2016","Electra","137","72608.63",6
+59,"Trek Domane S 5 Disc - 2017","Trek","26","67599.74",17
+59,"Trek Domane S 5 Disc - 2017","Trek","26","67599.74",0
+59,"Trek Domane S 5 Disc - 2017","Trek","26","67599.74",22
+48,"Trek Emonda S 4 - 2017","Trek","42","62999.58",5
+48,"Trek Emonda S 4 - 2017","Trek","42","62999.58",20
+48,"Trek Emonda S 4 - 2017","Trek","42","62999.58",2
+27,"Surly Big Dummy Frameset - 2017","Surly","62","61999.38",21
+18,"Pure Cycles Western 3-Speed - Women's - 2015/2016","Pure Cycles","134","60166.00",5
+18,"Pure Cycles Western 3-Speed - Women's - 2015/2016","Pure Cycles","134","60166.00",13
+18,"Pure Cycles Western 3-Speed - Women's - 2015/2016","Pure Cycles","134","60166.00",16
+155,"Trek Domane SLR 9 Disc - 2018","Trek","5","59999.95",25
+155,"Trek Domane SLR 9 Disc - 2018","Trek","5","59999.95",21
+155,"Trek Domane SLR 9 Disc - 2018","Trek","5","59999.95",8
+149,"Trek Domane SLR 8 Disc - 2018","Trek","8","59999.92",1
+31,"Surly Wednesday - 2017","Surly","36","58787.64",10
+17,"Pure Cycles Vine 8-Speed - 2016","Pure Cycles","133","57057.00",3
+17,"Pure Cycles Vine 8-Speed - 2016","Pure Cycles","133","57057.00",2
+17,"Pure Cycles Vine 8-Speed - 2016","Pure Cycles","133","57057.00",22
+60,"Sun Bicycles ElectroLite - 2017","Sun Bicycles","34","53039.66",7
+60,"Sun Bicycles ElectroLite - 2017","Sun Bicycles","34","53039.66",19
+60,"Sun Bicycles ElectroLite - 2017","Sun Bicycles","34","53039.66",1
+41,"Haro Shift R3 - 2017","Haro","35","51449.65",6
+41,"Haro Shift R3 - 2017","Haro","35","51449.65",10
+41,"Haro Shift R3 - 2017","Haro","35","51449.65",25
+19,"Pure Cycles William 3-Speed - 2016","Pure Cycles","109","48941.00",4
+19,"Pure Cycles William 3-Speed - 2016","Pure Cycles","109","48941.00",24
+19,"Pure Cycles William 3-Speed - 2016","Pure Cycles","109","48941.00",15
+23,"Electra Girl's Hawaii 1 (20-inch) - 2015/2016","Electra","154","46198.46",9
+23,"Electra Girl's Hawaii 1 (20-inch) - 2015/2016","Electra","154","46198.46",8
+23,"Electra Girl's Hawaii 1 (20-inch) - 2015/2016","Electra","154","46198.46",12
+57,"Trek Emonda S 5 - 2017","Trek","23","45999.77",27
+57,"Trek Emonda S 5 - 2017","Trek","23","45999.77",9
+57,"Trek Emonda S 5 - 2017","Trek","23","45999.77",1
+45,"Haro SR 1.2 - 2017","Haro","52","45239.48",13
+45,"Haro SR 1.2 - 2017","Haro","52","45239.48",1
+45,"Haro SR 1.2 - 2017","Haro","52","45239.48",15
+81,"Electra Amsterdam Fashion 7i Ladies' - 2017","Electra","40","43999.60",19
+81,"Electra Amsterdam Fashion 7i Ladies' - 2017","Electra","40","43999.60",25
+81,"Electra Amsterdam Fashion 7i Ladies' - 2017","Electra","40","43999.60",18
+13,"Electra Cruiser 1 (24-Inch) - 2016","Electra","157","42388.43",13
+13,"Electra Cruiser 1 (24-Inch) - 2016","Electra","157","42388.43",19
+13,"Electra Cruiser 1 (24-Inch) - 2016","Electra","157","42388.43",1
+203,"Trek Powerfly 7 FS - 2018","Trek","8","39999.92",7
+205,"Trek Super Commuter+ 8S - 2018","Trek","8","39999.92",9
+205,"Trek Super Commuter+ 8S - 2018","Trek","8","39999.92",13
+203,"Trek Powerfly 7 FS - 2018","Trek","8","39999.92",6
+205,"Trek Super Commuter+ 8S - 2018","Trek","8","39999.92",3
+203,"Trek Powerfly 7 FS - 2018","Trek","8","39999.92",4
+22,"Electra Girl's Hawaii 1 (16-inch) - 2015/2016","Electra","145","39148.55",20
+22,"Electra Girl's Hawaii 1 (16-inch) - 2015/2016","Electra","145","39148.55",29
+22,"Electra Girl's Hawaii 1 (16-inch) - 2015/2016","Electra","145","39148.55",0
+36,"Surly Troll Frameset - 2017","Surly","46","38317.54",26
+36,"Surly Troll Frameset - 2017","Surly","46","38317.54",15
+36,"Surly Troll Frameset - 2017","Surly","46","38317.54",28
+46,"Haro SR 1.3 - 2017","Haro","27","38069.73",16
+46,"Haro SR 1.3 - 2017","Haro","27","38069.73",19
+46,"Haro SR 1.3 - 2017","Haro","27","38069.73",18
+21,"Electra Cruiser 1 (24-Inch) - 2016","Electra","139","37528.61",8
+21,"Electra Cruiser 1 (24-Inch) - 2016","Electra","139","37528.61",16
+21,"Electra Cruiser 1 (24-Inch) - 2016","Electra","139","37528.61",24
+39,"Trek Stache 5 - 2017","Trek","25","37499.75",2
+39,"Trek Stache 5 - 2017","Trek","25","37499.75",22
+39,"Trek Stache 5 - 2017","Trek","25","37499.75",28
+153,"Trek Domane SL 7 Women's - 2018","Trek","7","34999.93",21
+153,"Trek Domane SL 7 Women's - 2018","Trek","7","34999.93",7
+153,"Trek Domane SL 7 Women's - 2018","Trek","7","34999.93",25
+29,"Trek X-Caliber 8 - 2017","Trek","35","34999.65",11
+29,"Trek X-Caliber 8 - 2017","Trek","35","34999.65",13
+29,"Trek X-Caliber 8 - 2017","Trek","35","34999.65",29
+14,"Electra Girl's Hawaii 1 (16-inch) - 2015/2016","Electra","124","33478.76",4
+14,"Electra Girl's Hawaii 1 (16-inch) - 2015/2016","Electra","124","33478.76",18
+14,"Electra Girl's Hawaii 1 (16-inch) - 2015/2016","Electra","124","33478.76",8
+148,"Trek Domane SL 8 Disc - 2018","Trek","6","32999.94",6
+252,"Electra Townie Commute Go! Ladies' - 2018","Electra","11","32999.89",20
+252,"Electra Townie Commute Go! Ladies' - 2018","Electra","11","32999.89",28
+252,"Electra Townie Commute Go! Ladies' - 2018","Electra","11","32999.89",27
+207,"Trek Boone 7 Disc - 2018","Trek","8","31999.92",29
+207,"Trek Boone 7 Disc - 2018","Trek","8","31999.92",27
+207,"Trek Boone 7 Disc - 2018","Trek","8","31999.92",8
+142,"Trek Fuel EX 8 29 XT - 2018","Trek","10","31999.90",24
+142,"Trek Fuel EX 8 29 XT - 2018","Trek","10","31999.90",29
+142,"Trek Fuel EX 8 29 XT - 2018","Trek","10","31999.90",22
+27,"Surly Big Dummy Frameset - 2017","Surly","31","30999.69",10
+52,"Surly Steamroller - 2017","Surly","35","30659.65",23
+52,"Surly Steamroller - 2017","Surly","35","30659.65",8
+52,"Surly Steamroller - 2017","Surly","35","30659.65",18
+77,"Electra Glam Punk 3i Ladies' - 2017","Electra","38","30399.62",16
+77,"Electra Glam Punk 3i Ladies' - 2017","Electra","38","30399.62",23
+77,"Electra Glam Punk 3i Ladies' - 2017","Electra","38","30399.62",25
+149,"Trek Domane SLR 8 Disc - 2018","Trek","4","29999.96",22
+140,"Trek Remedy 9.8 27.5 - 2018","Trek","6","29999.94",3
+30,"Surly Ice Cream Truck Frameset - 2017","Surly","30","29999.70",17
+30,"Surly Ice Cream Truck Frameset - 2017","Surly","30","29999.70",30
+30,"Surly Ice Cream Truck Frameset - 2017","Surly","30","29999.70",23
+31,"Surly Wednesday - 2017","Surly","18","29393.82",2
+204,"Trek Super Commuter+ 7 - 2018","Trek","8","28799.92",23
+204,"Trek Super Commuter+ 7 - 2018","Trek","8","28799.92",16
+204,"Trek Super Commuter+ 7 - 2018","Trek","8","28799.92",25
+194,"Trek XM700+ - 2018","Trek","8","27999.92",15
+194,"Trek XM700+ - 2018","Trek","8","27999.92",20
+194,"Trek XM700+ - 2018","Trek","8","27999.92",24
+91,"Trek Precaliber 24 (21-Speed) - Girls - 2017","Trek","78","27299.22",8
+101,"Electra Townie 7D (20-inch) - Boys' - 2017","Electra","80","27199.20",17
+64,"Electra Townie Original 7D - 2017","Electra","54","26459.46",30
+169,"Trek Emonda SLR 8 - 2018","Trek","4","25999.96",1
+169,"Trek Emonda SLR 8 - 2018","Trek","4","25999.96",25
+169,"Trek Emonda SLR 8 - 2018","Trek","4","25999.96",3
+171,"Trek Domane SL 6 - 2018","Trek","8","25599.92",3
+171,"Trek Domane SL 6 - 2018","Trek","8","25599.92",11
+171,"Trek Domane SL 6 - 2018","Trek","8","25599.92",28
+78,"Sun Bicycles Biscayne Tandem CB - 2017","Sun Bicycles","39","25271.61",13
+78,"Sun Bicycles Biscayne Tandem CB - 2017","Sun Bicycles","39","25271.61",4
+78,"Sun Bicycles Biscayne Tandem CB - 2017","Sun Bicycles","39","25271.61",19
+182,"Trek Domane SL 5 Disc - 2018","Trek","10","24999.90",28
+188,"Trek XM700+ Lowstep - 2018","Trek","7","24499.93",30
+188,"Trek XM700+ Lowstep - 2018","Trek","7","24499.93",29
+188,"Trek XM700+ Lowstep - 2018","Trek","7","24499.93",27
+160,"Trek Emonda SLR 6 - 2018","Trek","5","22499.95",27
+160,"Trek Emonda SLR 6 - 2018","Trek","5","22499.95",4
+160,"Trek Emonda SLR 6 - 2018","Trek","5","22499.95",0
+172,"Trek Domane ALR Disc Frameset - 2018","Trek","7","22399.93",16
+172,"Trek Domane ALR Disc Frameset - 2018","Trek","7","22399.93",3
+172,"Trek Domane ALR Disc Frameset - 2018","Trek","7","22399.93",22
+73,"Sun Bicycles Brickell Tandem 7 - 2017","Sun Bicycles","29","21749.71",20
+73,"Sun Bicycles Brickell Tandem 7 - 2017","Sun Bicycles","29","21749.71",7
+73,"Sun Bicycles Brickell Tandem 7 - 2017","Sun Bicycles","29","21749.71",3
+35,"Sun Bicycles Spider 3i - 2017","Sun Bicycles","26","21657.74",25
+35,"Sun Bicycles Spider 3i - 2017","Sun Bicycles","26","21657.74",18
+35,"Sun Bicycles Spider 3i - 2017","Sun Bicycles","26","21657.74",3
+103,"Sun Bicycles Streamway 3 - 2017","Sun Bicycles","39","21527.61",10
+103,"Sun Bicycles Streamway 3 - 2017","Sun Bicycles","39","21527.61",1
+103,"Sun Bicycles Streamway 3 - 2017","Sun Bicycles","39","21527.61",13
+70,"Electra Amsterdam Original 3i - 2015/2017","Electra","32","21119.68",2
+70,"Electra Amsterdam Original 3i - 2015/2017","Electra","32","21119.68",3
+70,"Electra Amsterdam Original 3i - 2015/2017","Electra","32","21119.68",6
+184,"Trek Domane SL 6 Disc - 2018","Trek","6","20999.94",0
+184,"Trek Domane SL 6 Disc - 2018","Trek","6","20999.94",21
+184,"Trek Domane SL 6 Disc - 2018","Trek","6","20999.94",4
+65,"Sun Bicycles Lil Bolt Type-R - 2017","Sun Bicycles","60","20819.40",10
+65,"Sun Bicycles Lil Bolt Type-R - 2017","Sun Bicycles","60","20819.40",1
+65,"Sun Bicycles Lil Bolt Type-R - 2017","Sun Bicycles","60","20819.40",16
+82,"Electra Amsterdam Original 3i Ladies' - 2017","Electra","31","20459.69",4
+82,"Electra Amsterdam Original 3i Ladies' - 2017","Electra","31","20459.69",1
+82,"Electra Amsterdam Original 3i Ladies' - 2017","Electra","31","20459.69",7
+72,"Sun Bicycles Biscayne Tandem 7 - 2017","Sun Bicycles","33","20459.67",1
+72,"Sun Bicycles Biscayne Tandem 7 - 2017","Sun Bicycles","33","20459.67",6
+72,"Sun Bicycles Biscayne Tandem 7 - 2017","Sun Bicycles","33","20459.67",9
+105,"Sun Bicycles Streamway 7 - 2017","Sun Bicycles","37","19757.63",1
+105,"Sun Bicycles Streamway 7 - 2017","Sun Bicycles","37","19757.63",7
+105,"Sun Bicycles Streamway 7 - 2017","Sun Bicycles","37","19757.63",3
+185,"Trek Conduit+ - 2018","Trek","7","19599.93",4
+185,"Trek Conduit+ - 2018","Trek","7","19599.93",15
+185,"Trek Conduit+ - 2018","Trek","7","19599.93",3
+156,"Trek Domane SL Frameset - 2018","Trek","3","19499.97",13
+156,"Trek Domane SL Frameset - 2018","Trek","3","19499.97",8
+156,"Trek Domane SL Frameset - 2018","Trek","3","19499.97",14
+100,"Electra Townie 3i EQ (20-inch) - Boys' - 2017","Electra","39","19109.61",28
+100,"Electra Townie 3i EQ (20-inch) - Boys' - 2017","Electra","39","19109.61",15
+102,"Electra Townie Original 7D - 2017","Electra","39","19109.61",12
+102,"Electra Townie Original 7D - 2017","Electra","39","19109.61",9
+102,"Electra Townie Original 7D - 2017","Electra","39","19109.61",22
+100,"Electra Townie 3i EQ (20-inch) - Boys' - 2017","Electra","39","19109.61",12
+106,"Sun Bicycles Cruz 3 - 2017","Sun Bicycles","42","18899.58",30
+106,"Sun Bicycles Cruz 3 - 2017","Sun Bicycles","42","18899.58",1
+106,"Sun Bicycles Cruz 3 - 2017","Sun Bicycles","42","18899.58",7
+186,"Trek CrossRip+ - 2018","Trek","4","17999.96",30
+186,"Trek CrossRip+ - 2018","Trek","4","17999.96",1
+186,"Trek CrossRip+ - 2018","Trek","4","17999.96",16
+251,"Electra Townie Commute Go! - 2018","Electra","6","17999.94",0
+251,"Electra Townie Commute Go! - 2018","Electra","6","17999.94",10
+198,"Electra Townie Commute Go! - 2018","Electra","6","17999.94",27
+251,"Electra Townie Commute Go! - 2018","Electra","6","17999.94",2
+198,"Electra Townie Commute Go! - 2018","Electra","6","17999.94",0
+198,"Electra Townie Commute Go! - 2018","Electra","6","17999.94",1
+202,"Trek Powerfly 5 Women's - 2018","Trek","5","17499.95",1
+202,"Trek Powerfly 5 Women's - 2018","Trek","5","17499.95",11
+202,"Trek Powerfly 5 Women's - 2018","Trek","5","17499.95",5
+71,"Sun Bicycles Atlas X-Type - 2017","Sun Bicycles","41","17096.59",13
+71,"Sun Bicycles Atlas X-Type - 2017","Sun Bicycles","41","17096.59",25
+71,"Sun Bicycles Atlas X-Type - 2017","Sun Bicycles","41","17096.59",30
+79,"Sun Bicycles Boardwalk (24-inch Wheels) - 2017","Sun Bicycles","42","16925.58",29
+190,"Trek Dual Sport+ - 2018","Trek","6","16799.94",21
+190,"Trek Dual Sport+ - 2018","Trek","6","16799.94",20
+190,"Trek Dual Sport+ - 2018","Trek","6","16799.94",18
+148,"Trek Domane SL 8 Disc - 2018","Trek","3","16499.97",27
+53,"Surly Ogre Frameset - 2017","Surly","22","16499.78",6
+53,"Surly Ogre Frameset - 2017","Surly","22","16499.78",17
+53,"Surly Ogre Frameset - 2017","Surly","22","16499.78",19
+33,"Surly Wednesday Frameset - 2017","Surly","35","16449.65",10
+33,"Surly Wednesday Frameset - 2017","Surly","35","16449.65",8
+33,"Surly Wednesday Frameset - 2017","Surly","35","16449.65",14
+93,"Haro Shredder 20 Girls - 2017","Haro","78","16379.22",22
+75,"Electra Cruiser Lux Fat Tire 1 Ladies - 2017","Electra","27","16199.73",23
+75,"Electra Cruiser Lux Fat Tire 1 Ladies - 2017","Electra","27","16199.73",11
+75,"Electra Cruiser Lux Fat Tire 1 Ladies - 2017","Electra","27","16199.73",29
+159,"Trek Emonda ALR 6 - 2018","Trek","7","16099.93",18
+159,"Trek Emonda ALR 6 - 2018","Trek","7","16099.93",30
+159,"Trek Emonda ALR 6 - 2018","Trek","7","16099.93",6
+173,"Trek Domane ALR Frameset - 2018","Trek","5","15999.95",17
+173,"Trek Domane ALR Frameset - 2018","Trek","5","15999.95",15
+115,"Trek Fuel EX 8 29 - 2018","Trek","5","15999.95",19
+173,"Trek Domane ALR Frameset - 2018","Trek","5","15999.95",2
+115,"Trek Fuel EX 8 29 - 2018","Trek","5","15999.95",10
+115,"Trek Fuel EX 8 29 - 2018","Trek","5","15999.95",25
+253,"Electra Townie Go! 8i Ladies' - 2018","Electra","6","15599.94",15
+253,"Electra Townie Go! 8i Ladies' - 2018","Electra","6","15599.94",29
+253,"Electra Townie Go! 8i Ladies' - 2018","Electra","6","15599.94",16
+38,"Haro Flightline Two 26 Plus - 2017","Haro","28","15399.72",18
+38,"Haro Flightline Two 26 Plus - 2017","Haro","28","15399.72",13
+38,"Haro Flightline Two 26 Plus - 2017","Haro","28","15399.72",23
+128,"Surly ECR 27.5 - 2018","Surly","8","15192.00",20
+128,"Surly ECR 27.5 - 2018","Surly","8","15192.00",28
+128,"Surly ECR 27.5 - 2018","Surly","8","15192.00",11
+140,"Trek Remedy 9.8 27.5 - 2018","Trek","3","14999.97",13
+139,"Trek Remedy 7 27.5 - 2018","Trek","5","14999.95",17
+209,"Trek Crockett 7 Disc - 2018","Trek","5","14999.95",22
+139,"Trek Remedy 7 27.5 - 2018","Trek","5","14999.95",21
+209,"Trek Crockett 7 Disc - 2018","Trek","5","14999.95",11
+139,"Trek Remedy 7 27.5 - 2018","Trek","5","14999.95",24
+209,"Trek Crockett 7 Disc - 2018","Trek","5","14999.95",1
+109,"Sun Bicycles Cruz 7 - Women's - 2017","Sun Bicycles","35","14594.65",30
+109,"Sun Bicycles Cruz 7 - Women's - 2017","Sun Bicycles","35","14594.65",25
+109,"Sun Bicycles Cruz 7 - Women's - 2017","Sun Bicycles","35","14594.65",24
+80,"Sun Bicycles Brickell Tandem CB - 2017","Sun Bicycles","19","14477.81",11
+80,"Sun Bicycles Brickell Tandem CB - 2017","Sun Bicycles","19","14477.81",22
+80,"Sun Bicycles Brickell Tandem CB - 2017","Sun Bicycles","19","14477.81",27
+104,"Sun Bicycles Streamway - 2017","Sun Bicycles","30","14459.70",26
+104,"Sun Bicycles Streamway - 2017","Sun Bicycles","30","14459.70",22
+104,"Sun Bicycles Streamway - 2017","Sun Bicycles","30","14459.70",25
+108,"Sun Bicycles Cruz 3 - Women's - 2017","Sun Bicycles","32","14399.68",15
+108,"Sun Bicycles Cruz 3 - Women's - 2017","Sun Bicycles","32","14399.68",29
+108,"Sun Bicycles Cruz 3 - Women's - 2017","Sun Bicycles","32","14399.68",23
+95,"Electra Girl's Hawaii 1 16 - 2017","Electra","47","14099.53",25
+95,"Electra Girl's Hawaii 1 16 - 2017","Electra","47","14099.53",10
+95,"Electra Girl's Hawaii 1 16 - 2017","Electra","47","14099.53",14
+193,"Trek Lift+ - 2018","Trek","5","13999.95",21
+193,"Trek Lift+ - 2018","Trek","5","13999.95",5
+193,"Trek Lift+ - 2018","Trek","5","13999.95",30
+91,"Trek Precaliber 24 (21-Speed) - Girls - 2017","Trek","39","13649.61",0
+101,"Electra Townie 7D (20-inch) - Boys' - 2017","Electra","40","13599.60",4
+150,"Trek Emonda SL 7 - 2018","Trek","3","13499.97",22
+150,"Trek Emonda SL 7 - 2018","Trek","3","13499.97",7
+150,"Trek Emonda SL 7 - 2018","Trek","3","13499.97",21
+138,"Trek Fuel EX 5 Plus - 2018","Trek","6","13499.94",17
+138,"Trek Fuel EX 5 Plus - 2018","Trek","6","13499.94",6
+138,"Trek Fuel EX 5 Plus - 2018","Trek","6","13499.94",16
+124,"Surly Krampus - 2018","Surly","9","13491.00",23
+124,"Surly Krampus - 2018","Surly","9","13491.00",11
+124,"Surly Krampus - 2018","Surly","9","13491.00",4
+64,"Electra Townie Original 7D - 2017","Electra","27","13229.73",22
+32,"Trek Farley Alloy Frameset - 2017","Trek","28","13159.72",0
+32,"Trek Farley Alloy Frameset - 2017","Trek","28","13159.72",13
+32,"Trek Farley Alloy Frameset - 2017","Trek","28","13159.72",14
+137,"Heller Shagamaw GX1 - 2018","Heller","5","12995.00",12
+137,"Heller Shagamaw GX1 - 2018","Heller","5","12995.00",17
+137,"Heller Shagamaw GX1 - 2018","Heller","5","12995.00",1
+145,"Trek Domane ALR 5 Disc - 2018","Trek","7","12599.93",5
+147,"Trek Domane ALR 5 Gravel - 2018","Trek","7","12599.93",8
+145,"Trek Domane ALR 5 Disc - 2018","Trek","7","12599.93",11
+147,"Trek Domane ALR 5 Gravel - 2018","Trek","7","12599.93",3
+147,"Trek Domane ALR 5 Gravel - 2018","Trek","7","12599.93",13
+145,"Trek Domane ALR 5 Disc - 2018","Trek","7","12599.93",23
+122,"Surly Troll Frameset - 2018","Surly","5","12499.95",22
+122,"Surly Troll Frameset - 2018","Surly","5","12499.95",11
+122,"Surly Troll Frameset - 2018","Surly","5","12499.95",8
+182,"Trek Domane SL 5 Disc - 2018","Trek","5","12499.95",21
+69,"Sun Bicycles Cruz 7 - 2017","Sun Bicycles","29","12092.71",22
+69,"Sun Bicycles Cruz 7 - 2017","Sun Bicycles","29","12092.71",4
+69,"Sun Bicycles Cruz 7 - 2017","Sun Bicycles","29","12092.71",29
+162,"Trek Emonda SL 6 Disc - 2018","Trek","4","11999.96",18
+162,"Trek Emonda SL 6 Disc - 2018","Trek","4","11999.96",14
+162,"Trek Emonda SL 6 Disc - 2018","Trek","4","11999.96",11
+135,"Trek X-Caliber Frameset - 2018","Trek","8","11999.92",15
+44,"Haro SR 1.1 - 2017","Haro","22","11879.78",1
+44,"Haro SR 1.1 - 2017","Haro","22","11879.78",24
+44,"Haro SR 1.1 - 2017","Haro","22","11879.78",26
+37,"Haro Flightline One ST - 2017","Haro","31","11779.69",5
+37,"Haro Flightline One ST - 2017","Haro","31","11779.69",12
+37,"Haro Flightline One ST - 2017","Haro","31","11779.69",30
+110,"Sun Bicycles Drifter 7 - 2017","Sun Bicycles","25","11774.75",7
+110,"Sun Bicycles Drifter 7 - 2017","Sun Bicycles","25","11774.75",1
+110,"Sun Bicycles Drifter 7 - 2017","Sun Bicycles","25","11774.75",11
+68,"Sun Bicycles Cruz 3 - 2017","Sun Bicycles","26","11699.74",18
+68,"Sun Bicycles Cruz 3 - 2017","Sun Bicycles","26","11699.74",23
+68,"Sun Bicycles Cruz 3 - 2017","Sun Bicycles","26","11699.74",30
+97,"Electra Savannah 3i (20-inch) - Girl's - 2017","Electra","33","11549.67",15
+97,"Electra Savannah 3i (20-inch) - Girl's - 2017","Electra","33","11549.67",28
+97,"Electra Savannah 3i (20-inch) - Girl's - 2017","Electra","33","11549.67",20
+196,"Trek Verve+ - 2018","Trek","5","11499.95",28
+196,"Trek Verve+ - 2018","Trek","5","11499.95",25
+196,"Trek Verve+ - 2018","Trek","5","11499.95",26
+197,"Trek Verve+ Lowstep - 2018","Trek","5","11499.95",22
+197,"Trek Verve+ Lowstep - 2018","Trek","5","11499.95",10
+197,"Trek Verve+ Lowstep - 2018","Trek","5","11499.95",8
+74,"Electra Cruiser Lux 1 - 2017","Electra","26","11439.74",9
+74,"Electra Cruiser Lux 1 - 2017","Electra","26","11439.74",23
+74,"Electra Cruiser Lux 1 - 2017","Electra","26","11439.74",17
+111,"Sun Bicycles Drifter 7 - Women's - 2017","Sun Bicycles","24","11303.76",11
+111,"Sun Bicycles Drifter 7 - Women's - 2017","Sun Bicycles","24","11303.76",29
+111,"Sun Bicycles Drifter 7 - Women's - 2017","Sun Bicycles","24","11303.76",6
+141,"Trek Stache 5 - 2018","Trek","7","11199.93",4
+141,"Trek Stache 5 - 2018","Trek","7","11199.93",21
+141,"Trek Stache 5 - 2018","Trek","7","11199.93",28
+177,"Trek Domane SLR 6 Disc - 2018","Trek","2","10999.98",19
+177,"Trek Domane SLR 6 Disc - 2018","Trek","2","10999.98",2
+177,"Trek Domane SLR 6 Disc - 2018","Trek","2","10999.98",9
+181,"Trek Domane SL 5 - 2018","Trek","5","10999.95",19
+181,"Trek Domane SL 5 - 2018","Trek","5","10999.95",8
+181,"Trek Domane SL 5 - 2018","Trek","5","10999.95",29
+151,"Trek Domane ALR 4 Disc Women's - 2018","Trek","7","10849.93",1
+151,"Trek Domane ALR 4 Disc Women's - 2018","Trek","7","10849.93",24
+151,"Trek Domane ALR 4 Disc Women's - 2018","Trek","7","10849.93",2
+96,"Electra Moto 3i (20-inch) - Boy's - 2017","Electra","31","10849.69",20
+96,"Electra Moto 3i (20-inch) - Boy's - 2017","Electra","31","10849.69",22
+96,"Electra Moto 3i (20-inch) - Boy's - 2017","Electra","31","10849.69",1
+208,"Trek Crockett 5 Disc - 2018","Trek","6","10799.94",12
+163,"Surly Pack Rat - 2018","Surly","8","10792.00",11
+163,"Surly Pack Rat - 2018","Surly","8","10792.00",30
+163,"Surly Pack Rat - 2018","Surly","8","10792.00",0
+107,"Sun Bicycles Cruz 7 - 2017","Sun Bicycles","25","10424.75",11
+107,"Sun Bicycles Cruz 7 - 2017","Sun Bicycles","25","10424.75",20
+107,"Sun Bicycles Cruz 7 - 2017","Sun Bicycles","25","10424.75",29
+131,"Heller Bloodhound Trail - 2018","Heller","4","10396.00",9
+131,"Heller Bloodhound Trail - 2018","Heller","4","10396.00",23
+131,"Heller Bloodhound Trail - 2018","Heller","4","10396.00",20
+99,"Electra Sugar Skulls 1 (20-inch) - Girl's - 2017","Electra","34","10199.66",28
+99,"Electra Sugar Skulls 1 (20-inch) - Girl's - 2017","Electra","34","10199.66",24
+99,"Electra Sugar Skulls 1 (20-inch) - Girl's - 2017","Electra","34","10199.66",19
+146,"Trek Domane SLR 6 - 2018","Trek","2","9999.98",3
+146,"Trek Domane SLR 6 - 2018","Trek","2","9999.98",6
+146,"Trek Domane SLR 6 - 2018","Trek","2","9999.98",9
+165,"Trek 1120 - 2018","Trek","4","9999.96",6
+120,"Trek Fuel EX 7 29 - 2018","Trek","4","9999.96",16
+165,"Trek 1120 - 2018","Trek","4","9999.96",16
+120,"Trek Fuel EX 7 29 - 2018","Trek","4","9999.96",25
+165,"Trek 1120 - 2018","Trek","4","9999.96",19
+120,"Trek Fuel EX 7 29 - 2018","Trek","4","9999.96",23
+235,"Electra Koa 3i Ladies' - 2018","Electra","11","9899.89",7
+235,"Electra Koa 3i Ladies' - 2018","Electra","11","9899.89",4
+235,"Electra Koa 3i Ladies' - 2018","Electra","11","9899.89",1
+85,"Haro Downtown 16 - 2017","Haro","30","9899.70",6
+85,"Haro Downtown 16 - 2017","Haro","30","9899.70",23
+85,"Haro Downtown 16 - 2017","Haro","30","9899.70",15
+98,"Electra Straight 8 3i (20-inch) - Boy's - 2017","Electra","20","9799.80",5
+98,"Electra Straight 8 3i (20-inch) - Boy's - 2017","Electra","20","9799.80",28
+98,"Electra Straight 8 3i (20-inch) - Boy's - 2017","Electra","20","9799.80",14
+175,"Trek Domane SLR Frameset - 2018","Trek","3","9599.97",3
+175,"Trek Domane SLR Frameset - 2018","Trek","3","9599.97",0
+175,"Trek Domane SLR Frameset - 2018","Trek","3","9599.97",2
+260,"Electra Townie Balloon 3i EQ Ladies' - 2018","Electra","12","9599.88",20
+129,"Trek X-Caliber 7 - 2018","Trek","10","9199.90",21
+66,"Sun Bicycles Revolutions 24 - 2017","Sun Bicycles","36","9035.64",12
+66,"Sun Bicycles Revolutions 24 - 2017","Sun Bicycles","36","9035.64",3
+66,"Sun Bicycles Revolutions 24 - 2017","Sun Bicycles","36","9035.64",22
+79,"Sun Bicycles Boardwalk (24-inch Wheels) - 2017","Sun Bicycles","21","8462.79",13
+187,"Trek Neko+ - 2018","Trek","3","8399.97",2
+191,"Electra Loft Go! 8i - 2018","Electra","3","8399.97",21
+187,"Trek Neko+ - 2018","Trek","3","8399.97",16
+187,"Trek Neko+ - 2018","Trek","3","8399.97",10
+191,"Electra Loft Go! 8i - 2018","Electra","3","8399.97",23
+191,"Electra Loft Go! 8i - 2018","Electra","3","8399.97",15
+93,"Haro Shredder 20 Girls - 2017","Haro","39","8189.61",18
+92,"Haro Shredder 20 - 2017","Haro","39","8189.61",22
+92,"Haro Shredder 20 - 2017","Haro","39","8189.61",0
+92,"Haro Shredder 20 - 2017","Haro","39","8189.61",28
+76,"Electra Girl's Hawaii 1 16 - 2017","Electra","27","8099.73",15
+76,"Electra Girl's Hawaii 1 16 - 2017","Electra","27","8099.73",20
+76,"Electra Girl's Hawaii 1 16 - 2017","Electra","27","8099.73",23
+123,"Trek Farley Carbon Frameset - 2018","Trek","8","7999.92",8
+123,"Trek Farley Carbon Frameset - 2018","Trek","8","7999.92",15
+123,"Trek Farley Carbon Frameset - 2018","Trek","8","7999.92",18
+210,"Surly Straggler - 2018","Surly","5","7745.00",25
+210,"Surly Straggler - 2018","Surly","5","7745.00",22
+210,"Surly Straggler - 2018","Surly","5","7745.00",10
+34,"Trek Session DH 27.5 Carbon Frameset - 2017","Trek","16","7519.84",6
+34,"Trek Session DH 27.5 Carbon Frameset - 2017","Trek","16","7519.84",2
+34,"Trek Session DH 27.5 Carbon Frameset - 2017","Trek","16","7519.84",24
+152,"Trek Domane SL 5 Disc Women's - 2018","Trek","3","7499.97",21
+152,"Trek Domane SL 5 Disc Women's - 2018","Trek","3","7499.97",1
+152,"Trek Domane SL 5 Disc Women's - 2018","Trek","3","7499.97",12
+166,"Trek Domane AL 2 Women's - 2018","Trek","10","7499.90",27
+180,"Trek Domane AL 3 Women's - 2018","Trek","8","7359.92",5
+180,"Trek Domane AL 3 Women's - 2018","Trek","8","7359.92",6
+180,"Trek Domane AL 3 Women's - 2018","Trek","8","7359.92",3
+216,"Electra Super Moto 8i - 2018","Electra","8","7199.92",5
+216,"Electra Super Moto 8i - 2018","Electra","8","7199.92",11
+216,"Electra Super Moto 8i - 2018","Electra","8","7199.92",19
+94,"Haro Shredder Pro 20 - 2017","Haro","28","6999.72",2
+94,"Haro Shredder Pro 20 - 2017","Haro","28","6999.72",6
+94,"Haro Shredder Pro 20 - 2017","Haro","28","6999.72",15
+206,"Trek Boone 5 Disc - 2018","Trek","2","6599.98",9
+206,"Trek Boone 5 Disc - 2018","Trek","2","6599.98",29
+206,"Trek Boone 5 Disc - 2018","Trek","2","6599.98",10
+157,"Trek Domane SL Frameset Women's - 2018","Trek","1","6499.99",12
+157,"Trek Domane SL Frameset Women's - 2018","Trek","1","6499.99",25
+157,"Trek Domane SL Frameset Women's - 2018","Trek","1","6499.99",28
+300,"Electra Townie Balloon 3i EQ Ladies' - 2018","Electra","8","6399.92",13
+300,"Electra Townie Balloon 3i EQ Ladies' - 2018","Electra","8","6399.92",3
+300,"Electra Townie Balloon 3i EQ Ladies' - 2018","Electra","8","6399.92",7
+310,"Electra Townie Commute 27D Ladies - 2018","Electra","7","6299.93",18
+310,"Electra Townie Commute 27D Ladies - 2018","Electra","7","6299.93",5
+310,"Electra Townie Commute 27D Ladies - 2018","Electra","7","6299.93",8
+242,"Electra Townie Commute 8D Ladies' - 2018","Electra","9","6299.91",10
+242,"Electra Townie Commute 8D Ladies' - 2018","Electra","9","6299.91",2
+242,"Electra Townie Commute 8D Ladies' - 2018","Electra","9","6299.91",5
+67,"Sun Bicycles Revolutions 24 - Girl's - 2017","Sun Bicycles","25","6274.75",6
+67,"Sun Bicycles Revolutions 24 - Girl's - 2017","Sun Bicycles","25","6274.75",19
+67,"Sun Bicycles Revolutions 24 - Girl's - 2017","Sun Bicycles","25","6274.75",8
+164,"Surly Straggler 650b - 2018","Surly","4","6196.00",18
+168,"Surly Straggler - 2018","Surly","4","6196.00",23
+164,"Surly Straggler 650b - 2018","Surly","4","6196.00",15
+164,"Surly Straggler 650b - 2018","Surly","4","6196.00",9
+168,"Surly Straggler - 2018","Surly","4","6196.00",29
+168,"Surly Straggler - 2018","Surly","4","6196.00",0
+304,"Electra Townie Original 21D EQ - 2017/2018","Electra","9","6119.91",23
+304,"Electra Townie Original 21D EQ - 2017/2018","Electra","9","6119.91",15
+304,"Electra Townie Original 21D EQ - 2017/2018","Electra","9","6119.91",6
+199,"Electra Townie Commute Go! Ladies' - 2018","Electra","2","5999.98",13
+199,"Electra Townie Commute Go! Ladies' - 2018","Electra","2","5999.98",5
+199,"Electra Townie Commute Go! Ladies' - 2018","Electra","2","5999.98",2
+135,"Trek X-Caliber Frameset - 2018","Trek","4","5999.96",30
+88,"Trek Precaliber 12 Girls - 2017","Trek","31","5889.69",8
+88,"Trek Precaliber 12 Girls - 2017","Trek","31","5889.69",7
+88,"Trek Precaliber 12 Girls - 2017","Trek","31","5889.69",28
+117,"Trek Ticket S Frame - 2018","Trek","4","5879.96",18
+117,"Trek Ticket S Frame - 2018","Trek","4","5879.96",15
+117,"Trek Ticket S Frame - 2018","Trek","4","5879.96",23
+225,"Electra Delivery 3i - 2016/2017/2018","Electra","6","5759.94",11
+225,"Electra Delivery 3i - 2016/2017/2018","Electra","6","5759.94",24
+225,"Electra Delivery 3i - 2016/2017/2018","Electra","6","5759.94",12
+87,"Trek Precaliber 12 Boys - 2017","Trek","30","5699.70",14
+87,"Trek Precaliber 12 Boys - 2017","Trek","30","5699.70",27
+87,"Trek Precaliber 12 Boys - 2017","Trek","30","5699.70",16
+161,"Surly ECR - 2018","Surly","3","5697.00",11
+161,"Surly ECR - 2018","Surly","3","5697.00",17
+161,"Surly ECR - 2018","Surly","3","5697.00",9
+89,"Trek Precaliber 16 Boys - 2017","Trek","27","5669.73",8
+89,"Trek Precaliber 16 Boys - 2017","Trek","27","5669.73",9
+89,"Trek Precaliber 16 Boys - 2017","Trek","27","5669.73",22
+189,"Trek Lift+ Lowstep - 2018","Trek","2","5599.98",6
+189,"Trek Lift+ Lowstep - 2018","Trek","2","5599.98",20
+189,"Trek Lift+ Lowstep - 2018","Trek","2","5599.98",13
+179,"Trek Domane AL 3 - 2018","Trek","6","5519.94",16
+136,"Trek Procaliber 6 - 2018","Trek","3","5399.97",4
+136,"Trek Procaliber 6 - 2018","Trek","3","5399.97",8
+136,"Trek Procaliber 6 - 2018","Trek","3","5399.97",12
+208,"Trek Crockett 5 Disc - 2018","Trek","3","5399.97",13
+306,"Electra Townie Balloon 7i EQ Ladies' - 2017/2018","Electra","6","5399.94",7
+234,"Electra Daydreamer 3i Ladies' - 2018","Electra","6","5399.94",13
+234,"Electra Daydreamer 3i Ladies' - 2018","Electra","6","5399.94",12
+306,"Electra Townie Balloon 7i EQ Ladies' - 2017/2018","Electra","6","5399.94",21
+306,"Electra Townie Balloon 7i EQ Ladies' - 2017/2018","Electra","6","5399.94",17
+234,"Electra Daydreamer 3i Ladies' - 2018","Electra","6","5399.94",24
+90,"Trek Precaliber 16 Girls - 2017","Trek","25","5249.75",4
+90,"Trek Precaliber 16 Girls - 2017","Trek","25","5249.75",9
+90,"Trek Precaliber 16 Girls - 2017","Trek","25","5249.75",26
+303,"Electra Townie Go! 8i - 2017/2018","Electra","2","5199.98",13
+303,"Electra Townie Go! 8i - 2017/2018","Electra","2","5199.98",23
+303,"Electra Townie Go! 8i - 2017/2018","Electra","2","5199.98",12
+237,"Electra Relic 3i - 2018","Electra","6","5099.94",30
+237,"Electra Relic 3i - 2018","Electra","6","5099.94",26
+237,"Electra Relic 3i - 2018","Electra","6","5099.94",16
+158,"Trek CrossRip 1 - 2018","Trek","5","4799.95",17
+158,"Trek CrossRip 1 - 2018","Trek","5","4799.95",0
+158,"Trek CrossRip 1 - 2018","Trek","5","4799.95",11
+260,"Electra Townie Balloon 3i EQ Ladies' - 2018","Electra","6","4799.94",5
+226,"Electra Townie Original 21D EQ - 2017/2018","Electra","7","4759.93",14
+226,"Electra Townie Original 21D EQ - 2017/2018","Electra","7","4759.93",18
+226,"Electra Townie Original 21D EQ - 2017/2018","Electra","7","4759.93",5
+127,"Surly Pack Rat Frameset - 2018","Surly","10","4699.90",12
+144,"Trek Domane ALR 4 Disc - 2018","Trek","3","4649.97",4
+144,"Trek Domane ALR 4 Disc - 2018","Trek","3","4649.97",7
+144,"Trek Domane ALR 4 Disc - 2018","Trek","3","4649.97",9
+130,"Trek Stache Carbon Frameset - 2018","Trek","5","4599.95",22
+130,"Trek Stache Carbon Frameset - 2018","Trek","5","4599.95",20
+130,"Trek Stache Carbon Frameset - 2018","Trek","5","4599.95",17
+129,"Trek X-Caliber 7 - 2018","Trek","5","4599.95",10
+201,"Trek Powerfly 5 FS - 2018","Trek","1","4499.99",30
+201,"Trek Powerfly 5 FS - 2018","Trek","1","4499.99",16
+201,"Trek Powerfly 5 FS - 2018","Trek","1","4499.99",24
+134,"Trek Remedy 27.5 C Frameset - 2018","Trek","3","4499.97",13
+134,"Trek Remedy 27.5 C Frameset - 2018","Trek","3","4499.97",26
+132,"Trek Procal AL Frameset - 2018","Trek","3","4499.97",6
+132,"Trek Procal AL Frameset - 2018","Trek","3","4499.97",16
+134,"Trek Remedy 27.5 C Frameset - 2018","Trek","3","4499.97",17
+133,"Trek Procaliber Frameset - 2018","Trek","3","4499.97",9
+133,"Trek Procaliber Frameset - 2018","Trek","3","4499.97",16
+132,"Trek Procal AL Frameset - 2018","Trek","3","4499.97",1
+133,"Trek Procaliber Frameset - 2018","Trek","3","4499.97",28
+301,"Electra Townie Balloon 7i EQ - 2018","Electra","5","4499.95",10
+257,"Electra Amsterdam Fashion 3i Ladies' - 2017/2018","Electra","5","4499.95",25
+214,"Electra Tiger Shark 3i - 2018","Electra","5","4499.95",4
+214,"Electra Tiger Shark 3i - 2018","Electra","5","4499.95",30
+301,"Electra Townie Balloon 7i EQ - 2018","Electra","5","4499.95",29
+257,"Electra Amsterdam Fashion 3i Ladies' - 2017/2018","Electra","5","4499.95",17
+301,"Electra Townie Balloon 7i EQ - 2018","Electra","5","4499.95",26
+214,"Electra Tiger Shark 3i - 2018","Electra","5","4499.95",7
+257,"Electra Amsterdam Fashion 3i Ladies' - 2017/2018","Electra","5","4499.95",5
+215,"Electra Queen of Hearts 3i - 2018","Electra","6","4499.94",11
+215,"Electra Queen of Hearts 3i - 2018","Electra","6","4499.94",1
+308,"Electra Townie Balloon 8D EQ Ladies' - 2016/2017/2018","Electra","6","4499.94",9
+307,"Electra Townie Balloon 8D EQ - 2016/2017/2018","Electra","6","4499.94",17
+308,"Electra Townie Balloon 8D EQ Ladies' - 2016/2017/2018","Electra","6","4499.94",15
+308,"Electra Townie Balloon 8D EQ Ladies' - 2016/2017/2018","Electra","6","4499.94",23
+215,"Electra Queen of Hearts 3i - 2018","Electra","6","4499.94",12
+302,"Electra Townie Original 1 - 2018","Electra","10","4499.90",6
+297,"Electra Under-The-Sea 1 16 - 2018","Electra","16","4479.84",22
+183,"Trek Domane SL 5 Women's - 2018","Trek","2","4399.98",26
+230,"Electra Cruiser Lux 1 Ladies' - 2018","Electra","10","4299.90",29
+230,"Electra Cruiser Lux 1 Ladies' - 2018","Electra","10","4299.90",7
+230,"Electra Cruiser Lux 1 Ladies' - 2018","Electra","10","4299.90",25
+248,"Electra Townie Original 7D EQ Ladies' - 2017/2018","Electra","7","4199.93",14
+248,"Electra Townie Original 7D EQ Ladies' - 2017/2018","Electra","7","4199.93",26
+248,"Electra Townie Original 7D EQ Ladies' - 2017/2018","Electra","7","4199.93",11
+243,"Electra Townie Original 21D EQ Ladies' - 2018","Electra","6","4079.94",7
+243,"Electra Townie Original 21D EQ Ladies' - 2018","Electra","6","4079.94",18
+243,"Electra Townie Original 21D EQ Ladies' - 2018","Electra","6","4079.94",11
+113,"Trek Marlin 5 - 2018","Trek","8","3919.92",7
+113,"Trek Marlin 5 - 2018","Trek","8","3919.92",23
+113,"Trek Marlin 5 - 2018","Trek","8","3919.92",24
+213,"Electra Cruiser 1 - 2016/2017/2018","Electra","14","3779.86",10
+249,"Electra White Water 3i - 2018","Electra","5","3749.95",6
+254,"Electra Townie Balloon 3i EQ - 2017/2018","Electra","5","3749.95",4
+249,"Electra White Water 3i - 2018","Electra","5","3749.95",10
+166,"Trek Domane AL 2 Women's - 2018","Trek","5","3749.95",23
+254,"Electra Townie Balloon 3i EQ - 2017/2018","Electra","5","3749.95",24
+254,"Electra Townie Balloon 3i EQ - 2017/2018","Electra","5","3749.95",7
+249,"Electra White Water 3i - 2018","Electra","5","3749.95",27
+223,"Electra Cruiser Lux 3i - 2018","Electra","7","3709.93",7
+223,"Electra Cruiser Lux 3i - 2018","Electra","7","3709.93",29
+223,"Electra Cruiser Lux 3i - 2018","Electra","7","3709.93",3
+217,"Electra Straight 8 3i - 2018","Electra","4","3639.96",22
+217,"Electra Straight 8 3i - 2018","Electra","4","3639.96",11
+217,"Electra Straight 8 3i - 2018","Electra","4","3639.96",4
+259,"Electra Amsterdam Royal 8i Ladies - 2018","Electra","3","3599.97",10
+259,"Electra Amsterdam Royal 8i Ladies - 2018","Electra","3","3599.97",16
+259,"Electra Amsterdam Royal 8i Ladies - 2018","Electra","3","3599.97",0
+240,"Electra Townie Commute 27D Ladies - 2018","Electra","4","3599.96",19
+240,"Electra Townie Commute 27D Ladies - 2018","Electra","4","3599.96",26
+240,"Electra Townie Commute 27D Ladies - 2018","Electra","4","3599.96",17
+86,"Trek Girl's Kickster - 2017","Trek","24","3599.76",27
+86,"Trek Girl's Kickster - 2017","Trek","24","3599.76",19
+83,"Trek Boy's Kickster - 2015/2017","Trek","24","3599.76",23
+86,"Trek Girl's Kickster - 2017","Trek","24","3599.76",24
+83,"Trek Boy's Kickster - 2015/2017","Trek","24","3599.76",13
+83,"Trek Boy's Kickster - 2015/2017","Trek","24","3599.76",21
+200,"Trek Powerfly 5 - 2018","Trek","1","3499.99",29
+200,"Trek Powerfly 5 - 2018","Trek","1","3499.99",11
+200,"Trek Powerfly 5 - 2018","Trek","1","3499.99",27
+114,"Trek Marlin 6 - 2018","Trek","6","3479.94",12
+126,"Surly Big Fat Dummy Frameset - 2018","Surly","7","3289.93",13
+126,"Surly Big Fat Dummy Frameset - 2018","Surly","7","3289.93",28
+126,"Surly Big Fat Dummy Frameset - 2018","Surly","7","3289.93",5
+176,"Trek Madone 9 Frameset - 2018","Trek","1","3199.99",11
+174,"Trek Domane SLR Disc Frameset - 2018","Trek","1","3199.99",26
+176,"Trek Madone 9 Frameset - 2018","Trek","1","3199.99",26
+176,"Trek Madone 9 Frameset - 2018","Trek","1","3199.99",6
+174,"Trek Domane SLR Disc Frameset - 2018","Trek","1","3199.99",1
+174,"Trek Domane SLR Disc Frameset - 2018","Trek","1","3199.99",8
+219,"Electra Moto 3i - 2018","Electra","5","3199.95",16
+219,"Electra Moto 3i - 2018","Electra","5","3199.95",29
+219,"Electra Moto 3i - 2018","Electra","5","3199.95",30
+295,"Electra Treasure 1 20 - 2018","Electra","10","3199.90",9
+295,"Electra Treasure 1 20 - 2018","Electra","10","3199.90",15
+295,"Electra Treasure 1 20 - 2018","Electra","10","3199.90",24
+211,"Surly Straggler 650b - 2018","Surly","2","3098.00",4
+211,"Surly Straggler 650b - 2018","Surly","2","3098.00",13
+211,"Surly Straggler 650b - 2018","Surly","2","3098.00",3
+118,"Trek X-Caliber 8 - 2018","Trek","3","2999.97",9
+118,"Trek X-Caliber 8 - 2018","Trek","3","2999.97",12
+118,"Trek X-Caliber 8 - 2018","Trek","3","2999.97",25
+178,"Trek Domane AL 2 - 2018","Trek","4","2999.96",1
+238,"Electra Townie Balloon 8D EQ - 2016/2017/2018","Electra","4","2999.96",12
+238,"Electra Townie Balloon 8D EQ - 2016/2017/2018","Electra","4","2999.96",20
+178,"Trek Domane AL 2 - 2018","Trek","4","2999.96",12
+238,"Electra Townie Balloon 8D EQ - 2016/2017/2018","Electra","4","2999.96",6
+178,"Trek Domane AL 2 - 2018","Trek","4","2999.96",23
+179,"Trek Domane AL 3 - 2018","Trek","3","2759.97",20
+255,"Electra Townie Balloon 7i EQ Ladies' - 2017/2018","Electra","3","2699.97",12
+255,"Electra Townie Balloon 7i EQ Ladies' - 2017/2018","Electra","3","2699.97",13
+255,"Electra Townie Balloon 7i EQ Ladies' - 2017/2018","Electra","3","2699.97",17
+261,"Electra Townie Balloon 7i EQ - 2018","Electra","3","2699.97",3
+261,"Electra Townie Balloon 7i EQ - 2018","Electra","3","2699.97",24
+261,"Electra Townie Balloon 7i EQ - 2018","Electra","3","2699.97",4
+84,"Sun Bicycles Lil Kitt'n - 2017","Sun Bicycles","24","2639.76",22
+84,"Sun Bicycles Lil Kitt'n - 2017","Sun Bicycles","24","2639.76",11
+84,"Sun Bicycles Lil Kitt'n - 2017","Sun Bicycles","24","2639.76",15
+265,"Strider Strider 20 Sport - 2018","Strider","9","2609.91",28
+265,"Strider Strider 20 Sport - 2018","Strider","9","2609.91",22
+265,"Strider Strider 20 Sport - 2018","Strider","9","2609.91",4
+192,"Electra Townie Go! 8i - 2017/2018","Electra","1","2599.99",10
+192,"Electra Townie Go! 8i - 2017/2018","Electra","1","2599.99",0
+250,"Electra Townie Go! 8i - 2017/2018","Electra","1","2599.99",3
+192,"Electra Townie Go! 8i - 2017/2018","Electra","1","2599.99",20
+250,"Electra Townie Go! 8i - 2017/2018","Electra","1","2599.99",16
+250,"Electra Townie Go! 8i - 2017/2018","Electra","1","2599.99",23
+229,"Electra Cruiser Lux 1 - 2016/2018","Electra","6","2579.94",7
+229,"Electra Cruiser Lux 1 - 2016/2018","Electra","6","2579.94",29
+229,"Electra Cruiser Lux 1 - 2016/2018","Electra","6","2579.94",27
+258,"Electra Amsterdam Royal 8i - 2017/2018","Electra","2","2519.80",10
+127,"Surly Pack Rat Frameset - 2018","Surly","5","2349.95",4
+119,"Trek Kids' Neko - 2018","Trek","5","2349.95",29
+119,"Trek Kids' Neko - 2018","Trek","5","2349.95",23
+119,"Trek Kids' Neko - 2018","Trek","5","2349.95",17
+241,"Electra Townie Commute 8D - 2018","Electra","3","2249.97",17
+241,"Electra Townie Commute 8D - 2018","Electra","3","2249.97",8
+311,"Electra Townie Commute 8D - 2018","Electra","3","2249.97",20
+307,"Electra Townie Balloon 8D EQ - 2016/2017/2018","Electra","3","2249.97",18
+241,"Electra Townie Commute 8D - 2018","Electra","3","2249.97",24
+236,"Electra Morningstar 3i Ladies' - 2018","Electra","3","2249.97",3
+236,"Electra Morningstar 3i Ladies' - 2018","Electra","3","2249.97",18
+311,"Electra Townie Commute 8D - 2018","Electra","3","2249.97",27
+116,"Trek Marlin 7 - 2017/2018","Trek","3","2249.97",30
+116,"Trek Marlin 7 - 2017/2018","Trek","3","2249.97",17
+116,"Trek Marlin 7 - 2017/2018","Trek","3","2249.97",24
+236,"Electra Morningstar 3i Ladies' - 2018","Electra","3","2249.97",7
+311,"Electra Townie Commute 8D - 2018","Electra","3","2249.97",23
+302,"Electra Townie Original 1 - 2018","Electra","5","2249.95",0
+283,"Electra Heartchya 1 (20-inch) - Girl's - 2018","Electra","7","2239.93",28
+283,"Electra Heartchya 1 (20-inch) - Girl's - 2018","Electra","7","2239.93",1
+283,"Electra Heartchya 1 (20-inch) - Girl's - 2018","Electra","7","2239.93",10
+282,"Electra Cyclosaurus 1 (16-inch) - Boy's - 2018","Electra","8","2239.92",6
+282,"Electra Cyclosaurus 1 (16-inch) - Boy's - 2018","Electra","8","2239.92",8
+297,"Electra Under-The-Sea 1 16 - 2018","Electra","8","2239.92",7
+282,"Electra Cyclosaurus 1 (16-inch) - Boy's - 2018","Electra","8","2239.92",18
+183,"Trek Domane SL 5 Women's - 2018","Trek","1","2199.99",11
+231,"Electra Cruiser Lux 3i Ladies' - 2018","Electra","4","2119.96",25
+231,"Electra Cruiser Lux 3i Ladies' - 2018","Electra","4","2119.96",6
+231,"Electra Cruiser Lux 3i Ladies' - 2018","Electra","4","2119.96",8
+245,"Electra Townie Original 3i EQ - 2017/2018","Electra","3","1979.97",3
+245,"Electra Townie Original 3i EQ - 2017/2018","Electra","3","1979.97",10
+245,"Electra Townie Original 3i EQ - 2017/2018","Electra","3","1979.97",18
+263,"Strider Classic 12 Balance Bike - 2018","Strider","22","1979.78",21
+233,"Electra Cruiser Lux Fat Tire 7D - 2018","Electra","3","1919.97",25
+246,"Electra Townie Original 3i EQ Ladies' - 2018","Electra","3","1919.97",0
+246,"Electra Townie Original 3i EQ Ladies' - 2018","Electra","3","1919.97",7
+246,"Electra Townie Original 3i EQ Ladies' - 2018","Electra","3","1919.97",10
+233,"Electra Cruiser Lux Fat Tire 7D - 2018","Electra","3","1919.97",9
+233,"Electra Cruiser Lux Fat Tire 7D - 2018","Electra","3","1919.97",5
+224,"Electra Cruiser Lux 7D - 2018","Electra","4","1919.96",23
+224,"Electra Cruiser Lux 7D - 2018","Electra","4","1919.96",4
+224,"Electra Cruiser Lux 7D - 2018","Electra","4","1919.96",16
+293,"Electra Tiger Shark 1 (20-inch) - Boys' - 2018","Electra","6","1919.94",12
+293,"Electra Tiger Shark 1 (20-inch) - Boys' - 2018","Electra","6","1919.94",14
+293,"Electra Tiger Shark 1 (20-inch) - Boys' - 2018","Electra","6","1919.94",18
+213,"Electra Cruiser 1 - 2016/2017/2018","Electra","7","1889.93",14
+292,"Electra Sweet Ride 3i (20-inch) - Girls' - 2018","Electra","5","1849.95",16
+292,"Electra Sweet Ride 3i (20-inch) - Girls' - 2018","Electra","5","1849.95",22
+292,"Electra Sweet Ride 3i (20-inch) - Girls' - 2018","Electra","5","1849.95",30
+313,"Electra Townie Original 1 Ladies' - 2018","Electra","4","1799.96",0
+313,"Electra Townie Original 1 Ladies' - 2018","Electra","4","1799.96",24
+313,"Electra Townie Original 1 Ladies' - 2018","Electra","4","1799.96",14
+114,"Trek Marlin 6 - 2018","Trek","3","1739.97",3
+244,"Electra Townie Original 21D Ladies' - 2018","Electra","3","1679.97",10
+244,"Electra Townie Original 21D Ladies' - 2018","Electra","3","1679.97",5
+244,"Electra Townie Original 21D Ladies' - 2018","Electra","3","1679.97",1
+271,"Trek Precaliber 16 Girl's - 2018","Trek","8","1679.92",6
+271,"Trek Precaliber 16 Girl's - 2018","Trek","8","1679.92",23
+271,"Trek Precaliber 16 Girl's - 2018","Trek","8","1679.92",26
+220,"Electra Cruiser 1 Ladies' - 2018","Electra","6","1619.94",0
+220,"Electra Cruiser 1 Ladies' - 2018","Electra","6","1619.94",6
+220,"Electra Cruiser 1 Ladies' - 2018","Electra","6","1619.94",4
+112,"Trek 820 - 2018","Trek","4","1519.96",1
+112,"Trek 820 - 2018","Trek","4","1519.96",17
+112,"Trek 820 - 2018","Trek","4","1519.96",24
+312,"Electra Townie Commute 8D Ladies' - 2018","Electra","2","1399.98",18
+312,"Electra Townie Commute 8D Ladies' - 2018","Electra","2","1399.98",23
+312,"Electra Townie Commute 8D Ladies' - 2018","Electra","2","1399.98",2
+298,"Electra Water Lily 1 (16-inch) - Girl's - 2018","Electra","5","1399.95",14
+286,"Electra Starship 1 16 - 2018","Electra","5","1399.95",3
+298,"Electra Water Lily 1 (16-inch) - Girl's - 2018","Electra","5","1399.95",26
+286,"Electra Starship 1 16 - 2018","Electra","5","1399.95",28
+298,"Electra Water Lily 1 (16-inch) - Girl's - 2018","Electra","5","1399.95",27
+286,"Electra Starship 1 16 - 2018","Electra","5","1399.95",7
+314,"Electra Townie Original 21D EQ Ladies' - 2018","Electra","2","1359.98",0
+170,"Trek CrossRip 2 - 2018","Trek","1","1299.99",14
+170,"Trek CrossRip 2 - 2018","Trek","1","1299.99",2
+170,"Trek CrossRip 2 - 2018","Trek","1","1299.99",13
+276,"Trek Precaliber 24 (7-Speed) - Boys - 2018","Trek","4","1279.96",14
+227,"Electra Cruiser 7D (24-Inch) Ladies' - 2016/2018","Electra","4","1279.96",12
+276,"Trek Precaliber 24 (7-Speed) - Boys - 2018","Trek","4","1279.96",9
+289,"Electra Superbolt 1 20 - 2018","Electra","4","1279.96",2
+227,"Electra Cruiser 7D (24-Inch) Ladies' - 2016/2018","Electra","4","1279.96",22
+227,"Electra Cruiser 7D (24-Inch) Ladies' - 2016/2018","Electra","4","1279.96",19
+276,"Trek Precaliber 24 (7-Speed) - Boys - 2018","Trek","4","1279.96",7
+268,"Trek Kickster - 2018","Trek","8","1279.92",23
+268,"Trek Kickster - 2018","Trek","8","1279.92",17
+268,"Trek Kickster - 2018","Trek","8","1279.92",3
+258,"Electra Amsterdam Royal 8i - 2017/2018","Electra","1","1259.90",25
+264,"Strider Sport 16 - 2018","Strider","5","1249.95",16
+264,"Strider Sport 16 - 2018","Strider","5","1249.95",13
+264,"Strider Sport 16 - 2018","Strider","5","1249.95",7
+247,"Electra Townie Original 7D EQ - 2018","Electra","2","1199.98",16
+247,"Electra Townie Original 7D EQ - 2018","Electra","2","1199.98",15
+247,"Electra Townie Original 7D EQ - 2018","Electra","2","1199.98",3
+269,"Trek Precaliber 12 Boy's - 2018","Trek","6","1199.94",22
+269,"Trek Precaliber 12 Boy's - 2018","Trek","6","1199.94",4
+269,"Trek Precaliber 12 Boy's - 2018","Trek","6","1199.94",26
+275,"Trek Precaliber 20 Girl's - 2018","Trek","5","1149.95",3
+275,"Trek Precaliber 20 Girl's - 2018","Trek","5","1149.95",23
+275,"Trek Precaliber 20 Girl's - 2018","Trek","5","1149.95",28
+315,"Electra Townie Original 21D Ladies' - 2018","Electra","2","1119.98",0
+143,"Trek Domane ALR 3 - 2018","Trek","1","1099.99",12
+143,"Trek Domane ALR 3 - 2018","Trek","1","1099.99",19
+143,"Trek Domane ALR 3 - 2018","Trek","1","1099.99",9
+263,"Strider Classic 12 Balance Bike - 2018","Strider","11","989.89",4
+232,"Electra Cruiser Lux 7D Ladies' - 2018","Electra","2","959.98",16
+232,"Electra Cruiser Lux 7D Ladies' - 2018","Electra","2","959.98",5
+232,"Electra Cruiser Lux 7D Ladies' - 2018","Electra","2","959.98",11
+281,"Electra Cruiser 7D (24-Inch) Ladies' - 2016/2018","Electra","3","959.97",3
+281,"Electra Cruiser 7D (24-Inch) Ladies' - 2016/2018","Electra","3","959.97",2
+228,"Electra Cruiser 7D Tall - 2016/2018","Electra","3","959.97",29
+281,"Electra Cruiser 7D (24-Inch) Ladies' - 2016/2018","Electra","3","959.97",11
+228,"Electra Cruiser 7D Tall - 2016/2018","Electra","3","959.97",22
+228,"Electra Cruiser 7D Tall - 2016/2018","Electra","3","959.97",7
+274,"Trek Precaliber 20 Boy's - 2018","Trek","4","919.96",15
+274,"Trek Precaliber 20 Boy's - 2018","Trek","4","919.96",7
+274,"Trek Precaliber 20 Boy's - 2018","Trek","4","919.96",19
+256,"Electra Townie Commute 27D - 2018","Electra","1","899.99",1
+309,"Electra Townie Commute 27D - 2018","Electra","1","899.99",9
+256,"Electra Townie Commute 27D - 2018","Electra","1","899.99",8
+309,"Electra Townie Commute 27D - 2018","Electra","1","899.99",7
+256,"Electra Townie Commute 27D - 2018","Electra","1","899.99",20
+309,"Electra Townie Commute 27D - 2018","Electra","1","899.99",30
+266,"Trek Superfly 20 - 2018","Trek","2","799.98",18
+239,"Electra Townie Balloon 8D EQ Ladies' - 2016/2017/2018","Electra","1","749.99",17
+167,"Surly ECR Frameset - 2018","Surly","1","749.99",8
+305,"Electra Townie Balloon 3i EQ - 2017/2018","Electra","1","749.99",11
+239,"Electra Townie Balloon 8D EQ Ladies' - 2016/2017/2018","Electra","1","749.99",29
+305,"Electra Townie Balloon 3i EQ - 2017/2018","Electra","1","749.99",23
+167,"Surly ECR Frameset - 2018","Surly","1","749.99",1
+167,"Surly ECR Frameset - 2018","Surly","1","749.99",28
+305,"Electra Townie Balloon 3i EQ - 2017/2018","Electra","1","749.99",21
+239,"Electra Townie Balloon 8D EQ Ladies' - 2016/2017/2018","Electra","1","749.99",28
+277,"Trek Precaliber 24 21-speed Boy's - 2018","Trek","2","739.98",13
+278,"Trek Precaliber 24 21-speed Girl's - 2018","Trek","2","739.98",17
+278,"Trek Precaliber 24 21-speed Girl's - 2018","Trek","2","739.98",8
+277,"Trek Precaliber 24 21-speed Boy's - 2018","Trek","2","739.98",26
+278,"Trek Precaliber 24 21-speed Girl's - 2018","Trek","2","739.98",15
+277,"Trek Precaliber 24 21-speed Boy's - 2018","Trek","2","739.98",4
+221,"Electra Cruiser 7D Ladies' - 2016/2018","Electra","2","639.98",7
+289,"Electra Superbolt 1 20 - 2018","Electra","2","639.98",5
+221,"Electra Cruiser 7D Ladies' - 2016/2018","Electra","2","639.98",12
+221,"Electra Cruiser 7D Ladies' - 2016/2018","Electra","2","639.98",25
+272,"Trek Precaliber 20 6-speed Boy's - 2018","Trek","2","579.98",12
+272,"Trek Precaliber 20 6-speed Boy's - 2018","Trek","2","579.98",1
+272,"Trek Precaliber 20 6-speed Boy's - 2018","Trek","2","579.98",14
+212,"Electra Townie Original 21D - 2018","Electra","1","559.99",23
+212,"Electra Townie Original 21D - 2018","Electra","1","559.99",17
+299,"Electra Townie Original 21D - 2018","Electra","1","559.99",0
+212,"Electra Townie Original 21D - 2018","Electra","1","559.99",22
+299,"Electra Townie Original 21D - 2018","Electra","1","559.99",29
+299,"Electra Townie Original 21D - 2018","Electra","1","559.99",18
+222,"Electra Cruiser 1 Tall - 2016/2018","Electra","2","539.98",12
+280,"Trek Superfly 24 - 2017/2018","Trek","1","489.99",23
+280,"Trek Superfly 24 - 2017/2018","Trek","1","489.99",1
+280,"Trek Superfly 24 - 2017/2018","Trek","1","489.99",11
+266,"Trek Superfly 20 - 2018","Trek","1","399.99",1
+288,"Electra Straight 8 1 (20-inch) - Boy's - 2018","Electra","1","389.99",2
+288,"Electra Straight 8 1 (20-inch) - Boy's - 2018","Electra","1","389.99",9
+288,"Electra Straight 8 1 (20-inch) - Boy's - 2018","Electra","1","389.99",13
+290,"Electra Superbolt 3i 20 - 2018","Electra","1","369.99",29
+296,"Electra Treasure 3i 20 - 2018","Electra","1","369.99",12
+294,"Electra Tiger Shark 3i (20-inch) - Boys' - 2018","Electra","1","369.99",7
+290,"Electra Superbolt 3i 20 - 2018","Electra","1","369.99",8
+294,"Electra Tiger Shark 3i (20-inch) - Boys' - 2018","Electra","1","369.99",13
+294,"Electra Tiger Shark 3i (20-inch) - Boys' - 2018","Electra","1","369.99",3
+290,"Electra Superbolt 3i 20 - 2018","Electra","1","369.99",6
+296,"Electra Treasure 3i 20 - 2018","Electra","1","369.99",8
+296,"Electra Treasure 3i 20 - 2018","Electra","1","369.99",9
+218,"Electra Cruiser 7D - 2016/2017/2018","Electra","1","319.99",26
+279,"Trek Precaliber 24 7-speed Girl's - 2018","Trek","1","319.99",18
+218,"Electra Cruiser 7D - 2016/2017/2018","Electra","1","319.99",21
+279,"Trek Precaliber 24 7-speed Girl's - 2018","Trek","1","319.99",17
+218,"Electra Cruiser 7D - 2016/2017/2018","Electra","1","319.99",27
+279,"Trek Precaliber 24 7-speed Girl's - 2018","Trek","1","319.99",15
+273,"Trek Precaliber 20 6-speed Girl's - 2018","Trek","1","289.99",28
+273,"Trek Precaliber 20 6-speed Girl's - 2018","Trek","1","289.99",19
+273,"Trek Precaliber 20 6-speed Girl's - 2018","Trek","1","289.99",20
+287,"Electra Straight 8 1 (16-inch) - Boy's - 2018","Electra","1","279.99",15
+287,"Electra Straight 8 1 (16-inch) - Boy's - 2018","Electra","1","279.99",2
+285,"Electra Soft Serve 1 (16-inch) - Girl's - 2018","Electra","1","279.99",22
+285,"Electra Soft Serve 1 (16-inch) - Girl's - 2018","Electra","1","279.99",2
+285,"Electra Soft Serve 1 (16-inch) - Girl's - 2018","Electra","1","279.99",20
+287,"Electra Straight 8 1 (16-inch) - Boy's - 2018","Electra","1","279.99",26
+222,"Electra Cruiser 1 Tall - 2016/2018","Electra","1","269.99",30
+262,"Trek MT 201 - 2018","Trek","1","249.99",6
+262,"Trek MT 201 - 2018","Trek","1","249.99",8
+262,"Trek MT 201 - 2018","Trek","1","249.99",29
+270,"Trek Precaliber 16 Boy's - 2018","Trek","1","209.99",15
+270,"Trek Precaliber 16 Boy's - 2018","Trek","1","209.99",6
+270,"Trek Precaliber 16 Boy's - 2018","Trek","1","209.99",16
+154,"Trek Domane SLR 6 Disc Women's - 2018","Trek","0","0",9
+1,"Trek 820 - 2016","Trek","0","0",27
+121,"Surly Krampus Frameset - 2018","Surly","0","0",19
+125,"Trek Kids' Dual Sport - 2018","Trek","0","0",10
+284,"Electra Savannah 1 (20-inch) - Girl's - 2018","Electra","0","0",27
+195,"Electra Townie Go! 8i Ladies' - 2018","Electra","0","0",19
+1,"Trek 820 - 2016","Trek","0","0",14
+267,"Trek Precaliber 12 Girl's - 2018","Trek","0","0",27
+284,"Electra Savannah 1 (20-inch) - Girl's - 2018","Electra","0","0",26
+121,"Surly Krampus Frameset - 2018","Surly","0","0",3
+121,"Surly Krampus Frameset - 2018","Surly","0","0",4
+125,"Trek Kids' Dual Sport - 2018","Trek","0","0",2
+291,"Electra Sweet Ride 1 (20-inch) - Girl's - 2018","Electra","0","0",9
+267,"Trek Precaliber 12 Girl's - 2018","Trek","0","0",21
+154,"Trek Domane SLR 6 Disc Women's - 2018","Trek","0","0",22
+321,"Trek Checkpoint ALR Frameset - 2019","Trek","0","0",0
+125,"Trek Kids' Dual Sport - 2018","Trek","0","0",22
+291,"Electra Sweet Ride 1 (20-inch) - Girl's - 2018","Electra","0","0",22
+319,"Trek Checkpoint SL 5 Women's - 2019","Trek","0","0",0
+267,"Trek Precaliber 12 Girl's - 2018","Trek","0","0",12
+320,"Trek Checkpoint SL 6 - 2019","Trek","0","0",0
+284,"Electra Savannah 1 (20-inch) - Girl's - 2018","Electra","0","0",6
+195,"Electra Townie Go! 8i Ladies' - 2018","Electra","0","0",1
+318,"Trek Checkpoint ALR 5 Women's - 2019","Trek","0","0",0
+317,"Trek Checkpoint ALR 5 - 2019","Trek","0","0",0
+291,"Electra Sweet Ride 1 (20-inch) - Girl's - 2018","Electra","0","0",10
+154,"Trek Domane SLR 6 Disc Women's - 2018","Trek","0","0",13
+316,"Trek Checkpoint ALR 4 Women's - 2019","Trek","0","0",0
+195,"Electra Townie Go! 8i Ladies' - 2018","Electra","0","0",20
